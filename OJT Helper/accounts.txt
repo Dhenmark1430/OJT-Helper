@@ -1,0 +1,6 @@
+Default accounts
+Role                Username       Password
+Admin               admin          admin1234
+Northstar Digital   northstar      Northstar1234
+Paper & Pixel       paperpixel     PaperPixel1234
+Student             Alaska Evap    1234
